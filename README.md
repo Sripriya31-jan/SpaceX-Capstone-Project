@@ -1,94 +1,138 @@
-# SpaceX-Capstone-Project
-Data Science Capstone Project – SpaceX Falcon 9 Landing Prediction.
+# 🚀 SpaceX Falcon 9 Landing Prediction
 
-# SpaceX Falcon 9 Landing Prediction 🚀
+**IBM Applied Data Science Capstone Project | Data Science & Machine Learning**
 
-## Project Overview
+Predicting the successful landing of SpaceX Falcon 9 first-stage rockets using data analysis, visualization, SQL, and machine learning.
 
-This project is part of the IBM Applied Data Science Capstone. It focuses on analyzing SpaceX Falcon 9 launch data and exploring the factors that influence the successful landing of the Falcon 9 first stage.
+## 📌 Project Overview
 
-The main objective is to use data science techniques to understand launch patterns and develop a machine learning approach for predicting landing success.
+This project analyzes SpaceX Falcon 9 launch data to identify the factors influencing first-stage landing success.
 
-## Project Objectives
+The main objective is to explore historical launch data, discover patterns, and develop machine learning models to predict whether the first stage of a Falcon 9 rocket will land successfully.
+
+## 🎯 Project Objectives
 
 - Collect and explore SpaceX launch data.
 - Perform data cleaning and preprocessing.
 - Analyze launch and landing patterns.
-- Explore relationships between different launch features.
+- Explore relationships between launch features.
 - Perform SQL-based data analysis.
-- Create geographical visualizations of launch sites.
-- Apply machine learning techniques for landing prediction.
+- Visualize geographical launch-site distributions.
+- Develop machine learning models for landing prediction.
+- Identify important factors influencing landing success.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- SQL
-- Scikit-learn
-- Folium and Cartopy
-- Plotly and Dash
+| Technology | Purpose |
+|---|---|
+| Python | Data analysis and programming |
+| Pandas & NumPy | Data processing |
+| Matplotlib & Seaborn | Data visualization |
+| SQL | Database analysis |
+| Scikit-learn | Machine learning |
+| Folium & Cartopy | Geographical visualization |
+| Plotly & Dash | Interactive visualization |
+| Jupyter Notebook | Project development |
 
-## Project Workflow
+## 📂 Project Workflow
 
 1. Data Collection
 2. Data Wrangling and Cleaning
 3. Exploratory Data Analysis (EDA)
-4. SQL Analysis
+4. SQL-Based Analysis
 5. Data Visualization
-6. Interactive Mapping and Dashboard Development
-7. Machine Learning and Prediction
+6. Interactive Mapping
+7. Machine Learning Model Development
+8. Model Evaluation and Prediction
 
-## Repository Contents
+## 📊 Project Visualizations
+
+### 1. Geographical Distribution of Launch Sites
+
+Visualizes the geographical locations of SpaceX launch sites.
+
+![SpaceX Launch Sites](images/launch_sites_map.png)
+
+### 2. Top 10 Features Affecting Landing Prediction
+
+Shows the most influential features identified by the machine learning model.
+
+![Feature Importance](images/feature_importance.png)
+
+### 3. Payload Mass vs Landing Success
+
+Explores the relationship between payload mass and Falcon 9 landing outcomes.
+
+![Payload Mass vs Landing Success](images/payload_mass_success.png)
+
+### 4. Landing Success Rate by Launch Site
+
+Compares landing success rates across different launch locations.
+
+![Launch Site Success Rate](images/launch_site_success.png)
+
+### 5. Falcon 9 Landing Success Rate Over the Years
+
+Shows how landing success rates changed over the years.
+
+![Yearly Landing Success Rate](images/yearly_success_rate.png)
+
+## 🤖 Machine Learning
+
+Machine learning techniques were applied to predict Falcon 9 first-stage landing success.
+
+The project includes:
+
+- Data preprocessing and feature preparation.
+- Classification model development.
+- Decision Tree classification.
+- Model comparison.
+- Feature importance analysis.
+- Landing success prediction.
+
+## 🔍 Key Findings
+
+- Launch-site characteristics are associated with landing outcomes.
+- Payload mass is an important feature to investigate.
+- Landing success rates have changed over the years.
+- Machine learning can identify patterns in historical launch data.
+- Feature importance analysis helps understand the factors influencing predictions.
+
+## 📁 Repository Contents
 
 | File | Description |
 |---|---|
-| SpaceX_Capstone_Project (1).ipynb | Project analysis notebook |
-| SpaceX_Final_Cleaned_Dataset.csv | Cleaned project dataset |
-| spacex_cleaned_data.csv | Processed SpaceX data |
-| Project Report PDF | Capstone project documentation |
+| `SpaceX_Capstone_Project (1).ipynb` | Complete project notebook |
+| `SpaceX_Final_Cleaned_Dataset.csv` | Final cleaned dataset |
+| `spacex_cleaned_data.csv` | Processed dataset |
+| `SpaceX_Capstone_Project_Report_Improved.pdf` | Project report |
+| `images/` | Project visualization screenshots |
 
-## Expected Outcome
+## 📄 Project Report
 
-The project aims to identify important factors associated with Falcon 9 first-stage landing success and demonstrate how data science and machine learning can support predictive analysis.
+[View SpaceX Capstone Project Report](SpaceX_Capstone_Project_Report_Improved.pdf)
 
-## Conclusion
+## 🏁 Conclusion
 
-This capstone project provides practical experience in data collection, data preprocessing, exploratory analysis, SQL, visualization, and machine learning using real-world SpaceX launch data.
+This project demonstrates the application of data science and machine learning techniques to real-world aerospace launch data.
 
----
+Through data collection, preprocessing, exploratory analysis, SQL, visualization, and predictive modeling, the project explores the factors associated with Falcon 9 first-stage landing success.
+
+---<img width="1920" height="1080" alt="Screenshot 2026-12-30 175059" src="https://github.com/user-attachments/assets/b5b1f4ce-8c26-4115-8fb0-a2bef92a48d3" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 175045" src="https://github.com/user-attachments/assets/dbc2f18c-4541-40b9-b7fe-cffb78e12951" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 175037" src="https://github.com/user-attachments/assets/b096add2-5d66-4e79-8819-c7d183f577cb" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 174954" src="https://github.com/user-attachments/assets/14ba8eff-7194-4faf-a2bb-f56c1c672b6e" />
+
+
+
+
+
+
 
 **Project:** IBM Applied Data Science Capstone
 
 **Domain:** Data Science and Machine Learning
-## 📊 Project Visualizations
 
-This section presents the key visualizations generated during the SpaceX Falcon 9 landing prediction analysis.
-
-### 1. Exploratory Data Analysis (EDA)
-- Launch success and failure distribution.
-- Payload mass analysis.
-- Relationship between launch features and landing outcomes.
-
-### 2. Launch Site Analysis
-- Geographical distribution of SpaceX launch sites.
-- Launch success patterns across different sites.
-
-### 3. Machine Learning Results
-- Comparison of classification models.
-- Model accuracy and evaluation metrics.
-- Decision Tree landing prediction results.
-
-### 4. Key Findings
-- Identified patterns associated with successful Falcon 9 first-stage landings.
-- Explored the influence of payload mass and launch-site characteristics.
-- Evaluated machine learning models for landing prediction.
-- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175045" src="https://github.com/user-attachments/assets/1b910a3b-f4ff-4fa2-8468-ffcc27626a30" />
-- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175059" src="https://github.com/user-attachments/assets/caef7b13-5e8a-4368-a82e-0f6a70bb0ebc" />
-- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175037" src="https://github.com/user-attachments/assets/6796e723-5084-47e7-a85f-48a44b76b922" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-30 175020" src="https://github.com/user-attachments/assets/6ddc2456-0819-4543-8207-393aa6d4835e" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-30 175020" src="https://github.com/user-attachments/assets/c53facc5-38df-43ce-af50-db96d479618d" />
-
+**Repository:** [SpaceX-Capstone-Project](https://github.com/Sripriya31-jan/SpaceX-Capstone-Project)
 
 
