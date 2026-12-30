@@ -1,2 +1,64 @@
 # SpaceX-Capstone-Project
 Data Science Capstone Project – SpaceX Falcon 9 Landing Prediction.
+
+# SpaceX Falcon 9 Landing Prediction 🚀
+
+## Project Overview
+
+This project is part of the IBM Applied Data Science Capstone. It focuses on analyzing SpaceX Falcon 9 launch data and exploring the factors that influence the successful landing of the Falcon 9 first stage.
+
+The main objective is to use data science techniques to understand launch patterns and develop a machine learning approach for predicting landing success.
+
+## Project Objectives
+
+- Collect and explore SpaceX launch data.
+- Perform data cleaning and preprocessing.
+- Analyze launch and landing patterns.
+- Explore relationships between different launch features.
+- Perform SQL-based data analysis.
+- Create geographical visualizations of launch sites.
+- Apply machine learning techniques for landing prediction.
+
+## Technologies Used
+
+- Python
+- Jupyter Notebook
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- SQL
+- Scikit-learn
+- Folium and Cartopy
+- Plotly and Dash
+
+## Project Workflow
+
+1. Data Collection
+2. Data Wrangling and Cleaning
+3. Exploratory Data Analysis (EDA)
+4. SQL Analysis
+5. Data Visualization
+6. Interactive Mapping and Dashboard Development
+7. Machine Learning and Prediction
+
+## Repository Contents
+
+| File | Description |
+|---|---|
+| SpaceX_Capstone_Project (1).ipynb | Project analysis notebook |
+| SpaceX_Final_Cleaned_Dataset.csv | Cleaned project dataset |
+| spacex_cleaned_data.csv | Processed SpaceX data |
+| Project Report PDF | Capstone project documentation |
+
+## Expected Outcome
+
+The project aims to identify important factors associated with Falcon 9 first-stage landing success and demonstrate how data science and machine learning can support predictive analysis.
+
+## Conclusion
+
+This capstone project provides practical experience in data collection, data preprocessing, exploratory analysis, SQL, visualization, and machine learning using real-world SpaceX launch data.
+
+---
+
+**Project:** IBM Applied Data Science Capstone
+
+**Domain:** Data Science and Machine Learning
