@@ -84,3 +84,11 @@ This section presents the key visualizations generated during the SpaceX Falcon 
 - Identified patterns associated with successful Falcon 9 first-stage landings.
 - Explored the influence of payload mass and launch-site characteristics.
 - Evaluated machine learning models for landing prediction.
+- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175045" src="https://github.com/user-attachments/assets/1b910a3b-f4ff-4fa2-8468-ffcc27626a30" />
+- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175059" src="https://github.com/user-attachments/assets/caef7b13-5e8a-4368-a82e-0f6a70bb0ebc" />
+- <img width="1920" height="1080" alt="Screenshot 2026-12-30 175037" src="https://github.com/user-attachments/assets/6796e723-5084-47e7-a85f-48a44b76b922" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 175020" src="https://github.com/user-attachments/assets/6ddc2456-0819-4543-8207-393aa6d4835e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 175020" src="https://github.com/user-attachments/assets/c53facc5-38df-43ce-af50-db96d479618d" />
+
+
+
