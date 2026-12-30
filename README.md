@@ -62,3 +62,25 @@ This capstone project provides practical experience in data collection, data pre
 **Project:** IBM Applied Data Science Capstone
 
 **Domain:** Data Science and Machine Learning
+## 📊 Project Visualizations
+
+This section presents the key visualizations generated during the SpaceX Falcon 9 landing prediction analysis.
+
+### 1. Exploratory Data Analysis (EDA)
+- Launch success and failure distribution.
+- Payload mass analysis.
+- Relationship between launch features and landing outcomes.
+
+### 2. Launch Site Analysis
+- Geographical distribution of SpaceX launch sites.
+- Launch success patterns across different sites.
+
+### 3. Machine Learning Results
+- Comparison of classification models.
+- Model accuracy and evaluation metrics.
+- Decision Tree landing prediction results.
+
+### 4. Key Findings
+- Identified patterns associated with successful Falcon 9 first-stage landings.
+- Explored the influence of payload mass and launch-site characteristics.
+- Evaluated machine learning models for landing prediction.
